@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Email Spam Detector</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="title">📧 Email Spam Detector</h1>
+        <p class="subtitle">
+            Paste any email text below and click "Check Spam". This tool uses ML to classify spam in seconds.
+        </p>
+
+        <textarea id="emailInput" placeholder="Paste email message here..."></textarea>
+
+        <div class="info-bar">
+            <span id="wordCount">Words: 0</span>
+        </div>
+
+        <button class="btn" onclick="checkSpam()">Check Spam</button>
+
+        <div id="resultBox" class="result hidden"></div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
